@@ -1,5 +1,3 @@
-#summary Project view and description.
-
 = Application View =
 
 v.1.0.0.3
