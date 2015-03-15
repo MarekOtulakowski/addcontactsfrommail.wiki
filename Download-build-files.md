@@ -5,5 +5,6 @@
 addcontactsfrommail_v1.0.0.5.zip
 * fixed " in contact mail name
 * refactoring adding sender
+
 source_addcontactsfrommail_v1.0.0.5.zip
 * last WindowsForm version
