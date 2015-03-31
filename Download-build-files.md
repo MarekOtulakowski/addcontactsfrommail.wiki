@@ -8,3 +8,8 @@ addcontactsfrommail_v1.0.0.5.zip
 
 source_addcontactsfrommail_v1.0.0.5.zip
 * last WindowsForm version
+
+AddContactsFromMails_v1.2.0.0.exe
+* add sign Open Source Certyficate assembly
+* fix connect to running MS Outlook (testing only MS Outlook 2010)
+* adding some icons
